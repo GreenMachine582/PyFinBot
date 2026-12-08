@@ -1,0 +1,10 @@
+version = "0.7.0"
+profile = "dev-main"
+
+[project]
+name = "pyfinbot"
+release_type = "python"
+extra_files = [{ path = "src/pyfinbot/version.py" }]
+
+[checks]
+required = ["lint", "test (3.12)", "test (3.14)"]
