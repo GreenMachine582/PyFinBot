@@ -179,3 +179,8 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# >>> repo-kit: local
+# Worktree-local links written by `rk wt start --link`
+.repo-kit.local.toml
+# <<< repo-kit: local
