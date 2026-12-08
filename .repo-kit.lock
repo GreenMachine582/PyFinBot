@@ -1,0 +1,72 @@
+{
+  "files": {
+    ".github/workflows/pr-checks.yml": {
+      "layer": "common",
+      "mode": "managed",
+      "sha256": "5f5c13bc1184834cbb927d13e9451fcb432ea4d04896b0e0e2947b22c168ab27"
+    },
+    ".github/workflows/release.yml": {
+      "layer": "profiles/dev-main",
+      "mode": "managed",
+      "sha256": "8be6e5fe20462426fcbb9b416e0e323d8f0836653e8ce52843714fd176c738ea"
+    },
+    ".github/workflows/update-prs-trigger.yml": {
+      "layer": "common",
+      "mode": "managed",
+      "sha256": "3a0fb729db67402f41c375a593815d4879d4a4e6930850a8b1a0256da6afcc34"
+    },
+    ".github/workflows/update-prs.yml": {
+      "layer": "common",
+      "mode": "managed",
+      "sha256": "723e2f4930f1bac1079f470aaea69f1fd756f5646cf4a249283c2fe67f52737c"
+    },
+    ".gitignore": {
+      "blocks": {
+        "local": {
+          "layer": "common",
+          "sha256": "8d0100a55ad04be1ebf7eb3c9c57cd0acf255092e2ba13d3864bee5fa58b5171"
+        }
+      },
+      "mode": "block"
+    },
+    ".release-please-manifest.json": {
+      "layer": "profiles/dev-main",
+      "mode": "seeded",
+      "sha256": "8d4345027875e882e486777538e2f463d77e81842d36a04776d756e69e25939a"
+    },
+    ".repo-kit.toml": {
+      "layer": "common",
+      "mode": "seeded",
+      "sha256": "2214ea16f40b4fd036eef05bcd0b44ea372246eee3857c7ae8416c8c82ad4072"
+    },
+    "CONTRIBUTING.md": {
+      "blocks": {
+        "branches": {
+          "layer": "profiles/dev-main",
+          "sha256": "733cd3ad5cb92f866178df6bb1b0d096f206d79473caee7d606ae26e1bc8f4aa"
+        },
+        "chained-prs": {
+          "layer": "profiles/dev-main",
+          "sha256": "d96c0d81f9495c3af8249626fa7e39b81b72c8bd8f3c64f9ef669268706a9d63"
+        },
+        "pull-requests": {
+          "layer": "profiles/dev-main",
+          "sha256": "d4c37a324ac2575b3477205f84f895daa20d71ec9dc2db3cc7d38b4c2c8eacb1"
+        },
+        "releasing": {
+          "layer": "profiles/dev-main",
+          "sha256": "a57b5893764cd4078d83a1f9c68d73b7fb4a6c837bf576a22c1ca7ef1c3b5c53"
+        }
+      },
+      "mode": "block"
+    },
+    "release-please-config.json": {
+      "layer": "profiles/dev-main",
+      "mode": "managed",
+      "sha256": "2107d7d18eeff8af8f1acbb345342aa575b6ec7e6a5a1326f11ce546d34958e7"
+    }
+  },
+  "ref_sha": "dcad5a8823ffe08401292d68aba7a7ff8bf134ef",
+  "ref_sha_version": "0.7.0",
+  "version": "0.7.0"
+}
