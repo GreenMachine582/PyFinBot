@@ -121,20 +121,21 @@ invariants and the release order:
 
 ## Rules
 
-GitHub settings live in the repo and are applied with `scripts/apply-rulesets.sh`, which needs an authenticated
-`gh` with admin rights. Rerun it whenever one of these files changes:
+repo-kit builds the GitHub repo settings and the `repo-kit: dev`, `repo-kit: main` and `repo-kit: tags` rulesets
+from [`.repo-kit.toml`](.repo-kit.toml); nothing is kept as JSON in the repo. The required checks are repo-kit's
+`pr-checks / …` jobs plus `[checks].required` (`lint`, `test (3.12)`, `test (3.14)`).
 
-| File | What it sets |
-|---|---|
-| [`.github/repo-settings.json`](.github/repo-settings.json) | Merge commits only (no squash or rebase), delete the branch on merge, the **Update branch** button, auto-merge |
-| [`.github/rulesets/dev.json`](.github/rulesets/dev.json) | `dev`: PR with a merge commit, green required checks, no force-push or deletion |
-| [`.github/rulesets/main.json`](.github/rulesets/main.json) | `main`: the same, without `commits` |
-| [`.github/rulesets/tags.json`](.github/rulesets/tags.json) | `v*` tags can't be moved or deleted, and only release-please (the `gth-release-bot` app) creates them |
+- `rk github diff` compares what's live on GitHub with the config. It's read-only.
+- `rk github apply` shows the same diff, asks, backs up the live settings and rulesets, then writes them. It needs an
+  authenticated `gh` with admin rights. Run it after changing `.repo-kit.toml` or upgrading repo-kit.
+
+See repo-kit's [rulesets guide](https://github.com/GreenMachine582/repo-kit/blob/main/docs/rulesets.md) for what each
+ruleset sets.
 
 In an emergency the admin can merge a PR past failing checks (a logged bypass), but nobody, admin included, can push
 straight to `main` or `dev`. Use the bypass to fix a broken pipeline, not to skip one.
 
-`scripts/prune-branches.sh` cleans up branches after merges. It's a dry run by default, and `--apply` deletes. It
-removes local branches whose PR merged, and origin branches whose PR merged or was closed. It never touches `dev`,
-`main`, the checked-out branch, a branch with an open PR or no PR, or one with commits beyond what its PR merged
+`rk branches prune` cleans up branches after merges. It's a dry run by default, and `--apply` deletes. It removes
+local branches whose PR merged, and origin branches whose PR merged or was closed. It never touches `dev`, `main`, a
+branch checked out in a worktree, a branch with an open PR or no PR, or one with commits beyond what its PR merged
 (reported as `newer`, so check it by hand).
