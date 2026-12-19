@@ -28,9 +28,9 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: GreenMachine582/repo-kit/.github/workflows/update-prs.yml@dcad5a8823ffe08401292d68aba7a7ff8bf134ef # v0.7.0
+    uses: GreenMachine582/repo-kit/.github/workflows/update-prs.yml@ef35a9528557b5881d3de729ab0173c854be815f # v0.8.0
     with:
-      ref: dcad5a8823ffe08401292d68aba7a7ff8bf134ef
+      ref: ef35a9528557b5881d3de729ab0173c854be815f
       client-id: ${{ vars.GTH_PR_BOT_CLIENT_ID }}
       dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry-run }}
       trigger-event: ${{ github.event.workflow_run.event || github.event_name }}
