@@ -3,12 +3,12 @@
     ".github/workflows/pr-checks.yml": {
       "layer": "common",
       "mode": "managed",
-      "sha256": "5f5c13bc1184834cbb927d13e9451fcb432ea4d04896b0e0e2947b22c168ab27"
+      "sha256": "5a371056a41df6de2828e1cadf02fd749f23457646be280da59b0e07bbe6e97d"
     },
     ".github/workflows/release.yml": {
       "layer": "profiles/dev-main",
       "mode": "managed",
-      "sha256": "8be6e5fe20462426fcbb9b416e0e323d8f0836653e8ce52843714fd176c738ea"
+      "sha256": "19f28b534b66b7d5ee9062e8eab0ffc03e43d0446aebf744147bc3dae10d55d9"
     },
     ".github/workflows/update-prs-trigger.yml": {
       "layer": "common",
@@ -18,7 +18,7 @@
     ".github/workflows/update-prs.yml": {
       "layer": "common",
       "mode": "managed",
-      "sha256": "723e2f4930f1bac1079f470aaea69f1fd756f5646cf4a249283c2fe67f52737c"
+      "sha256": "ec5e84e110cd1f363de2d850dba1bead6aeb861a09816dbf6d3968cb5c6cf464"
     },
     ".gitignore": {
       "blocks": {
@@ -60,13 +60,18 @@
       },
       "mode": "block"
     },
+    "REVIEW.md": {
+      "layer": "common",
+      "mode": "seeded",
+      "sha256": "c9b23c56ee69db5f862dce4c3a8b93d0d555b799417c8015239eb3f05467a102"
+    },
     "release-please-config.json": {
       "layer": "profiles/dev-main",
       "mode": "managed",
       "sha256": "2107d7d18eeff8af8f1acbb345342aa575b6ec7e6a5a1326f11ce546d34958e7"
     }
   },
-  "ref_sha": "dcad5a8823ffe08401292d68aba7a7ff8bf134ef",
-  "ref_sha_version": "0.7.0",
-  "version": "0.7.0"
+  "ref_sha": "ef35a9528557b5881d3de729ab0173c854be815f",
+  "ref_sha_version": "0.8.0",
+  "version": "0.8.0"
 }
