@@ -19,6 +19,6 @@ jobs:
   pr-checks:
     permissions:
       contents: read
-    uses: GreenMachine582/repo-kit/.github/workflows/pr-checks.yml@dcad5a8823ffe08401292d68aba7a7ff8bf134ef # v0.7.0
+    uses: GreenMachine582/repo-kit/.github/workflows/pr-checks.yml@ef35a9528557b5881d3de729ab0173c854be815f # v0.8.0
     with:
       ref: dcad5a8823ffe08401292d68aba7a7ff8bf134ef
