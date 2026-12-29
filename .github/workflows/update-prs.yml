@@ -28,7 +28,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: GreenMachine582/repo-kit/.github/workflows/update-prs.yml@dcad5a8823ffe08401292d68aba7a7ff8bf134ef # v0.7.0
+    uses: GreenMachine582/repo-kit/.github/workflows/update-prs.yml@592c6d3dc5811c975f74a2e0780478893d298473 # v0.9.1
     with:
       ref: dcad5a8823ffe08401292d68aba7a7ff8bf134ef
       client-id: ${{ vars.GTH_PR_BOT_CLIENT_ID }}
